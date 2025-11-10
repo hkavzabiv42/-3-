@@ -1,0 +1,94 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+h1{
+  font-family: "Aboreto", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+h3{
+  font-family: "Aboreto", system-ui;
+  font-weight: 900;
+  font-style: normal;
+  font-size: 48px;
+}
+.container{
+	padding: 5%;
+}
+main{
+	width: 90vw;
+	height: 110vh;
+	background: #b09679;
+	display: flex;
+	flex-direction: column;
+	padding: 0 2% 2% 2%;
+}
+header{
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+}
+.logo{
+	width: 10%;
+	height: 35%;
+	align-self: end;
+}
+section{
+	display: flex;
+	flex-direction: column;
+	width: 95%;
+	height: 70%;
+	background: #FFFFFF;
+	margin: 0 0 0 8%;
+}
+.section_block{
+	width: 100%;
+	height: 40%;
+	display: flex;
+	flex-direction: row;
+	padding: 5%;
+	align-items: end;
+}
+.block_item{
+	width: 50%;
+	height: 90%;
+	display: flex;
+	flex-direction: column;
+}
+.img_device{
+	width: 70%;
+	height: 80%;
+	align-self: end;
+	margin-top: -50px;
+}
+.img_div{
+	width: 100%;
+	height: 50%;
+	display: flex;
+	flex-direction: row;
+
+}
+.item_icon{
+	width: 10%;
+	height: 70%;
+	margin: 0 20px 20px ;
+}
+footer{
+	width: 100%;
+	height: 20%;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-evenly;
+}
+.footer_item{
+	width: 15%;
+	height: 90%;
+	background: #d4b89b;
+	border-radius: 20em;
+	margin: 2% ;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
